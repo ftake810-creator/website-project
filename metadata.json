@@ -1,0 +1,6 @@
+{
+  "name": "POM POM GROUP",
+  "description": "Official 18+ private community platform featuring member wallet ledger, verified tasks, exclusive videos, posts, referral rewards, and Super Admin governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

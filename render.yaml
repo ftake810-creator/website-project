@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: pom-pom-group
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.18.0
+      - key: DATA_DIR
+        value: ./data
+      - key: PRIMARY_ADMIN_PHONE
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DOWNLOAD_TOKEN_SECRET
+        generateValue: true
+      - key: REWARD_WEBHOOK_SECRET
+        sync: false
+      - key: SMS_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
